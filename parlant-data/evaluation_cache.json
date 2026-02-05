@@ -1,0 +1,80 @@
+{
+  "guideline_evaluations_3.1.2": [
+    {
+      "id": "f36c9c44c74205c9cb4d2f3c8badb4c8",
+      "creation_utc": "2026-02-03T08:13:24.061310+00:00",
+      "version": "3.1.2",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer responds to the agent's inquiry about how they can help",
+          "agent_action": "The agent responds with a brief, friendly greeting and asks how they can help today"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "16bce6e28ba492da5edca3465fb8498a",
+      "creation_utc": "2026-02-03T08:13:24.061564+00:00",
+      "version": "3.1.2",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer provides the necessary clarification",
+          "agent_action": "The agent asks one specific clarifying question"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "ddfb87e599efce644667a537650e0d8b",
+      "creation_utc": "2026-02-03T08:13:24.061718+00:00",
+      "version": "3.1.2",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer provides explicit confirmation of their choice",
+          "agent_action": "The agent summarizes the customer's choice and asks for explicit confirmation before finalizing"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "d4e8cdfbf6c40f2dc9a183e81c6f1689",
+      "creation_utc": "2026-02-03T08:13:24.061818+00:00",
+      "version": "3.1.2",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "75fceb7cfef96ec7a074de5228f54c59",
+      "creation_utc": "2026-02-03T08:13:26.066515+00:00",
+      "version": "3.1.2",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    }
+  ],
+  "journey_evaluations_3.1.2": []
+}

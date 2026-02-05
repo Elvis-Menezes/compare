@@ -1,0 +1,147 @@
+[2m2026-02-03T07:46:26.480586Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.1.2[0m
+[2m2026-02-03T07:46:26.480737Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory '/home/elvis/compare/parlant-data'[0m
+[2m2026-02-03T07:46:26.481769Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-03T08:13:16.109899Z[0m [[32m[1minfo     [0m] [1m[<main>] Parlant server version 3.1.2[0m
+[2m2026-02-03T08:13:16.110241Z[0m [[32m[1minfo     [0m] [1m[<main>] Using home directory '/home/elvis/compare/parlant-data'[0m
+[2m2026-02-03T08:13:16.112675Z[0m [[32m[1minfo     [0m] [1m[<main>] No external modules selected[0m
+[2m2026-02-03T08:13:16.119794Z[0m [[32m[1minfo     [0m] [1m[<main>] Initialized OpenAIService[0m
+[2m2026-02-03T08:13:26.150013Z[0m [[32m[1minfo     [0m] [1m[<main>] .-----------------------------------------.[0m
+[2m2026-02-03T08:13:26.150196Z[0m [[32m[1minfo     [0m] [1m[<main>] | Server is ready for some serious action |[0m
+[2m2026-02-03T08:13:26.150269Z[0m [[32m[1minfo     [0m] [1m[<main>] '-----------------------------------------'[0m
+[2m2026-02-03T08:13:26.150353Z[0m [[32m[1minfo     [0m] [1m[<main>] Server authorization policy: development[0m
+[2m2026-02-03T08:13:26.150440Z[0m [[32m[1minfo     [0m] [1m[<main>] Try the Sandbox UI at http://localhost:8800[0m
+[2m2026-02-03T08:13:27.185730Z[0m [[32m[1minfo     [0m] [1m[<main>] Server is ready to accept requests.[0m
+[2m2026-02-03T08:13:30.254813Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:13:41.019204Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:14:03.595992Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:14:11.608028Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:14:27.881298Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:14:40.267728Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:14:58.862197Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:15:07.117627Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:15:26.671181Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:15:34.432285Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:15:53.753113Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:16:07.794119Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:16:32.691428Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:16:40.724532Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:17:00.442435Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:17:18.580483Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:17:50.489179Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:18:04.056357Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:18:18.600782Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:18:36.881780Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:18:54.892252Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:19:03.669954Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:19:21.060759Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:19:37.326900Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:20:28.025334Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:20:51.920559Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:21:09.219635Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:21:32.435270Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:21:41.715421Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:21:50.002385Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:22:20.917753Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:22:38.900767Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:22:48.681001Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:23:03.753472Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:23:20.284018Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:23:36.865069Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:24:03.468045Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:24:11.014508Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:24:24.997933Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:24:45.755387Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:25:03.538773Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:25:15.791306Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:25:38.090892Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:25:54.754200Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:26:17.560285Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:26:28.423176Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:26:56.764416Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:27:15.223535Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:27:37.522560Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:27:50.642992Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:28:09.626525Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:28:17.182023Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:28:34.307490Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:28:41.866615Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:28:58.820651Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:29:06.891651Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:29:23.640518Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:29:36.006302Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:30:01.683858Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:30:17.840463Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:30:34.208482Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:30:42.029658Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:31:03.646213Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:31:22.117845Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:31:54.405753Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:32:01.975219Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:32:14.590223Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:32:33.185991Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:33:01.768346Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:33:14.478066Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:33:32.444565Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:33:42.829971Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:34:01.969507Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:34:09.812425Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:34:20.154951Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:34:26.992672Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:34:48.160576Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:35:04.921825Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:35:32.230706Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:35:39.854138Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:35:57.656272Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:36:06.838862Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:36:24.315488Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:36:45.635146Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:37:03.317956Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:37:10.707568Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:37:20.577762Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:37:39.329170Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:38:07.328586Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:38:15.976704Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:38:35.580571Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:38:42.964653Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:38:52.854455Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:39:00.227772Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:39:38.422610Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:39:51.149936Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:40:20.137984Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:40:34.022521Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:40:43.924465Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:40:56.887932Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:41:23.269952Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:41:32.131441Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:41:50.298777Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:41:58.394143Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:42:14.460521Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:42:23.087845Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:42:42.789751Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:42:52.182105Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:43:19.362079Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:43:28.010812Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:43:52.286743Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:44:10.790209Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:44:34.707219Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:44:53.309151Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:45:02.471434Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:45:12.948543Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:45:43.748770Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:45:59.464845Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:46:09.885229Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:46:29.638190Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:46:50.555882Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:46:58.742524Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:47:25.559385Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:47:32.690450Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:48:03.538189Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:48:17.375245Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:48:27.585843Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:48:48.351750Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:49:15.178527Z[0m [[33m[1mwarning  [0m] [1m[<main>][GuidelineMatcher] Processing cancelled[0m
+[2m2026-02-03T08:49:37.934870Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:49:57.719311Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:50:06.381445Z[0m [[33m[1mwarning  [0m] [1m[<main>] Processing cancelled [0m
+[2m2026-02-03T08:50:21.341766Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Cancelling all remaining tasks (2)[0m
+[2m2026-02-03T08:50:21.347391Z[0m [[32m[1minfo     [0m] [1m[<main>] BackgroundTaskService: Shutting down[0m

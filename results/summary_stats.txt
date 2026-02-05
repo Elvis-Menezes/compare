@@ -1,0 +1,57 @@
+======================================================================
+PARLANT vs LANGGRAPH LATENCY EXPERIMENT - STATISTICAL SUMMARY
+======================================================================
+
+DESCRIPTIVE STATISTICS
+----------------------------------------------------------------------
+
+PARLANT
+  Count:    240
+  Mean:     5779.31 ms
+  Median:   4565.58 ms
+  Std Dev:  3756.29 ms
+  Min:      2321.10 ms
+  Max:      28205.55 ms
+  P25:      2833.78 ms
+  P75:      7425.22 ms
+  P95:      12787.27 ms
+
+LANGGRAPH
+  Count:    240
+  Mean:     1509.87 ms
+  Median:   994.65 ms
+  Std Dev:  1063.02 ms
+  Min:      568.03 ms
+  Max:      5877.61 ms
+  P25:      811.69 ms
+  P75:      2299.73 ms
+  P95:      3662.66 ms
+
+======================================================================
+STATISTICAL TESTS
+----------------------------------------------------------------------
+
+Normality Test (Shapiro-Wilk):
+  Parlant:   p-value = 0.0000 (non-normal)
+  LangGraph: p-value = 0.0000 (non-normal)
+
+Mann-Whitney U test (non-parametric):
+  U-statistic: 54045.0000
+  p-value:     0.0000
+  Result:      highly significant (p < 0.001)
+
+Effect Size (Cohen's d):
+  Cohen's d:   1.5467 (large effect)
+
+======================================================================
+SUMMARY
+----------------------------------------------------------------------
+
+Mean Difference: +4269.43 ms (+282.8%)
+LangGraph is 282.8% faster on average
+
+Statistical test used: Mann-Whitney U
+Statistical significance: highly significant (p < 0.001)
+Practical significance: large effect (|d| = 1.55)
+
+======================================================================
